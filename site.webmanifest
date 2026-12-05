@@ -1,0 +1,20 @@
+{
+ "name": "Watsonville Water Damage Pros",
+ "short_name": "Watsonville Pros",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "theme_color": "#262320",
+ "background_color": "#F3EEE6",
+ "display": "browser",
+ "start_url": "/"
+}
